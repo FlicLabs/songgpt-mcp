@@ -1,0 +1,37 @@
+{
+  "name": "@fliclabs/songgpt-mcp",
+  "version": "2.0.0",
+  "description": "Official Hearing-Enabled SongGPT MCP Server bridge (stdio to Streamable HTTP). Give Claude, Cursor, ChatGPT, and Codex real DSP ears on AI music plus song generation, Last-30% repair, and SHA-256 provenance.",
+  "type": "module",
+  "bin": {
+    "songgpt-mcp": "./bin/songgpt-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "songgpt",
+    "ai-music",
+    "audio-forensics",
+    "lufs",
+    "stems",
+    "remotion"
+  ],
+  "homepage": "https://songgpt.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FlicLabs/songgpt-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FlicLabs/songgpt-mcp/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.songgpt/songgpt-mcp",
+  "title": "SongGPT Hearing-Enabled Studio MCP v2",
+  "description": "Give AI coding & creative agents real DSP ears (LUFS, 5.5-11kHz digital sizzle, late-track decay, abrupt cutoffs, BPM/key), Last-30% surgical repairs, SHA-256 provenance receipts, Vibe Radio, and full vocal song generation.",
+  "repository": {
+    "url": "https://github.com/FlicLabs/songgpt-mcp",
+    "source": "github"
+  },
+  "version": "2.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://be.songgpt.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@fliclabs/songgpt-mcp",
+      "version": "2.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SONGGPT_API_KEY",
+          "description": "Personal SongGPT Studio API key from https://songgpt.com/mcp",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
