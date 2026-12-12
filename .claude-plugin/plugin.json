@@ -1,0 +1,26 @@
+{
+  "name": "songgpt",
+  "version": "2.0.0",
+  "description": "Official Hearing-Enabled SongGPT MCP Server v2 over Streamable HTTP: deterministic DSP audio forensics (LUFS, true-peak, 5.5-11kHz digital sizzle, late-track decay, abrupt cutoffs, BPM/key), Last-30% surgical repairs, SHA-256 provenance receipts, Sovereign Archive exports, Vibe Radio, Remotion music video blueprints, and vocal song generation.",
+  "author": {
+    "name": "SongGPT",
+    "email": "hello@songgpt.com",
+    "url": "https://songgpt.com"
+  },
+  "homepage": "https://songgpt.com/mcp",
+  "repository": "https://github.com/FlicLabs/songgpt-mcp",
+  "privacyPolicyUrl": "https://songgpt.com/privacy-policy",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "songgpt",
+    "ai-music",
+    "audio-forensics",
+    "lufs",
+    "music-generation",
+    "remotion",
+    "provenance",
+    "streamable-http"
+  ]
+}

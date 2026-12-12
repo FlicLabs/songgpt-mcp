@@ -1,0 +1,48 @@
+{
+  "name": "songgpt",
+  "version": "2.0.0",
+  "description": "Official Hearing-Enabled SongGPT MCP Server v2 over Streamable HTTP: deterministic DSP audio forensics (LUFS, true-peak, 5.5-11kHz digital sizzle, late-track decay, abrupt cutoffs, BPM/key), Last-30% surgical repairs, SHA-256 provenance receipts, Sovereign Archive exports, Vibe Radio, Remotion music video blueprints, and vocal song generation.",
+  "author": {
+    "name": "SongGPT",
+    "url": "https://songgpt.com"
+  },
+  "homepage": "https://songgpt.com/mcp",
+  "repository": "https://github.com/FlicLabs/songgpt-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "songgpt",
+    "ai-music",
+    "audio-forensics",
+    "lufs",
+    "music-generation",
+    "remotion",
+    "provenance",
+    "streamable-http"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "SongGPT",
+    "shortDescription": "AI song generation, DSP audio forensics & repair via MCP",
+    "longDescription": "Official Hearing-Enabled SongGPT MCP Server v2 over Streamable HTTP: deterministic DSP audio forensics (LUFS, true-peak, 5.5-11kHz digital sizzle, late-track decay, abrupt cutoffs, BPM/key), Last-30% surgical repairs, SHA-256 provenance receipts, Sovereign Archive exports, Vibe Radio, Remotion music video blueprints, and vocal song generation.",
+    "developerName": "SongGPT",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://songgpt.com/mcp",
+    "supportURL": "https://songgpt.com/mcp",
+    "privacyPolicyURL": "https://songgpt.com/privacy-policy",
+    "defaultPrompt": [
+      "Analyze audio forensics (LUFS, digital sizzle, BPM, key, and energy map) on an audio URL via SongGPT.",
+      "List SongGPT Vibe Radio starter presets and generate a new track with custom lyrics.",
+      "Generate a Last-30% surgical repair plan and SHA-256 provenance receipt for a SongGPT track."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [],
+    "brandColor": "#7C3AED"
+  }
+}

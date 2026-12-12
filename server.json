@@ -1,31 +1,38 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "com.songgpt/songgpt-mcp",
-  "title": "SongGPT Hearing-Enabled Studio MCP v2",
-  "description": "Give AI coding & creative agents real DSP ears (LUFS, 5.5-11kHz digital sizzle, late-track decay, abrupt cutoffs, BPM/key), Last-30% surgical repairs, SHA-256 provenance receipts, Vibe Radio, and full vocal song generation.",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.FlicLabs/songgpt",
+  "title": "SongGPT — Hearing-Enabled AI Music & Audio Forensics MCP",
+  "description": "AI music generation, DSP audio forensics (LUFS, sizzle, BPM), Last-30% repair & SHA-256 receipts.",
+  "version": "2.0.0",
+  "websiteUrl": "https://songgpt.com/mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/FlicLabs/songgpt-mcp/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/FlicLabs/songgpt-mcp/main/assets/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/FlicLabs/songgpt-mcp",
     "source": "github"
   },
-  "version": "2.0.0",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://be.songgpt.com/mcp"
-    }
-  ],
-  "packages": [
-    {
-      "registryType": "npm",
-      "identifier": "@fliclabs/songgpt-mcp",
-      "version": "2.0.0",
-      "transport": {
-        "type": "stdio"
-      },
-      "environmentVariables": [
+      "url": "https://be.songgpt.com/mcp",
+      "headers": [
         {
-          "name": "SONGGPT_API_KEY",
-          "description": "Personal SongGPT Studio API key from https://songgpt.com/mcp",
+          "name": "Authorization",
+          "description": "Optional for public Vibe Radio presets, external audio_url forensics & provenance receipts; required (Bearer YOUR_SONGGPT_API_KEY from https://songgpt.com/mcp) for song generation, surgical repair, and account library tools.",
           "isRequired": false,
           "isSecret": true
         }

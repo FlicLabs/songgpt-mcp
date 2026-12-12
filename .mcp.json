@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "songgpt": {
+      "type": "http",
+      "url": "https://be.songgpt.com/mcp"
+    }
+  }
+}
