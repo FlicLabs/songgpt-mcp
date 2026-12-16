@@ -1,5 +1,7 @@
 # SongGPT — Hearing-Enabled AI Music & Audio Forensics MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fliclabs-songgpt-mcp-ddc6a01c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fliclabs-songgpt-mcp-ddc6a01c)
+
 [![FlicLabs/songgpt-mcp MCP server](https://glama.ai/mcp/servers/FlicLabs/songgpt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FlicLabs/songgpt-mcp) [![skills.sh](https://img.shields.io/badge/skills.sh-songgpt--mcp-111827)](https://skills.sh/fliclabs/songgpt-mcp) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.FlicLabs%2Fsonggpt-2563eb)](https://registry.modelcontextprotocol.io/v0/servers?search=songgpt) [![Validate Manifests & Skills](https://github.com/FlicLabs/songgpt-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/FlicLabs/songgpt-mcp/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 Official Hearing-Enabled SongGPT MCP Server v2 over Streamable HTTP: deterministic DSP audio forensics (LUFS, true-peak, 5.5-11kHz digital sizzle, late-track decay, abrupt cutoffs, BPM/key), Last-30% surgical repairs, SHA-256 provenance receipts, Sovereign Archive exports, Vibe Radio, Remotion music video blueprints, and vocal song generation.
