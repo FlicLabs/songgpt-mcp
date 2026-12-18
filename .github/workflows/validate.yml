@@ -11,6 +11,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Test bridge offline
+        run: node --test test/*.test.mjs
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:

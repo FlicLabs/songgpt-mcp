@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.FlicLabs/songgpt",
   "title": "SongGPT — Hearing-Enabled AI Music & Audio Forensics MCP",
-  "description": "AI music generation, DSP audio forensics (LUFS, sizzle, BPM), Last-30% repair & SHA-256 receipts.",
-  "version": "2.0.0",
+  "description": "Generate music, analyze audio and plan fixes.",
+  "version": "2.1.0",
   "websiteUrl": "https://songgpt.com/mcp",
   "icons": [
     {
@@ -32,7 +32,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional for public Vibe Radio presets, external audio_url forensics & provenance receipts; required (Bearer YOUR_SONGGPT_API_KEY from https://songgpt.com/mcp) for song generation, surgical repair, and account library tools.",
+          "description": "Bearer <key> · Only list_radio_presets and get_credit_options work without a key. For other tools, create an API key at https://songgpt.com/labs/mcp.",
           "isRequired": false,
           "isSecret": true
         }

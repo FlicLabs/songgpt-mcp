@@ -12,5 +12,5 @@ Please include reproduction steps, affected endpoint or file path, and potential
 ## Security Architecture
 
 - **Declarative remote MCP manifests:** This repository publishes declarative manifests (`server.json`, `.mcp.json`, `mcp.json`, plugin manifests, and Markdown Agent Skills) pointing to `https://be.songgpt.com/mcp`.
-- **Scoped Bearer credentials:** Optional for public Vibe Radio presets, external audio_url forensics & provenance receipts; required (Bearer YOUR_SONGGPT_API_KEY from https://songgpt.com/mcp) for song generation, surgical repair, and account library tools.
+- Only `list_radio_presets` and `get_credit_options` work without a key. For other tools, create an API key at `https://songgpt.com/labs/mcp`.
 - **Privacy Policy:** [https://songgpt.com/privacy-policy](https://songgpt.com/privacy-policy)

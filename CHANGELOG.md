@@ -2,6 +2,14 @@
 
 All notable changes to `FlicLabs/songgpt-mcp` are documented in this file.
 
+## [2.1.0] - 2026-12-18
+
+Only `list_radio_presets` and `get_credit_options` work without a key. For other tools, create an API key at `https://songgpt.com/labs/mcp`.
+
+Set `max_credits` per generation. If the charge exceeds it, nothing starts. `0` blocks charges but won’t force a free slot. Give each generation a new `request_id` and reuse it for unchanged retries within 24 hours to avoid duplicate charges. Store API keys in your client’s secret settings, never in chat.
+
+The bridge rejects custom endpoints and command-line keys. Add `--self-test` to check the public connection without sending or testing your key.
+
 ## [2.0.0] - 2026-12-12
 
 ### Added

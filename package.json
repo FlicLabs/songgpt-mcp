@@ -1,7 +1,7 @@
 {
   "name": "@fliclabs/songgpt-mcp",
-  "version": "2.0.0",
-  "description": "Official Hearing-Enabled SongGPT MCP Server bridge (stdio to Streamable HTTP). Give Claude, Cursor, ChatGPT, and Codex real DSP ears on AI music plus song generation, Last-30% repair, and SHA-256 provenance.",
+  "version": "2.1.0",
+  "description": "View prices and radio presets without a key. With a SongGPT API key, preview settings, analyze audio and plan fixes for free. Generating songs requires a key and may use credits. You can cap credits per song.",
   "type": "module",
   "bin": {
     "songgpt-mcp": "./bin/songgpt-mcp.mjs"
@@ -33,5 +33,8 @@
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
   }
 }

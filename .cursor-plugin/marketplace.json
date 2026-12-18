@@ -5,13 +5,13 @@
     "email": "hello@songgpt.com"
   },
   "metadata": {
-    "description": "Official SongGPT Cursor plugin marketplace: AI music generation, DSP audio forensics (LUFS, sizzle, BPM), Last-30% repair & SHA-256 receipts."
+    "description": "View prices and radio presets without a key. With a SongGPT API key, preview settings, analyze audio and plan fixes for free. Generating songs requires a key and may use credits. You can cap credits per song."
   },
   "plugins": [
     {
       "name": "songgpt",
       "source": ".",
-      "description": "Official Hearing-Enabled SongGPT MCP Server v2 over Streamable HTTP: deterministic DSP audio forensics (LUFS, true-peak, 5.5-11kHz digital sizzle, late-track decay, abrupt cutoffs, BPM/key), Last-30% surgical repairs, SHA-256 provenance receipts, Sovereign Archive exports, Vibe Radio, Remotion music video blueprints, and vocal song generation."
+      "description": "View prices and radio presets without a key. With a SongGPT API key, preview settings, analyze audio and plan fixes for free. Generating songs requires a key and may use credits. You can cap credits per song."
     }
   ]
 }
